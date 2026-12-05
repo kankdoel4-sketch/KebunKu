@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Jadi Petani KebunKu"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#2E7D32" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Daftar gratis, jualan langsung ke pembeli!"
+        android:layout_marginTop="8dp" />
+
+    <EditText
+        android:id="@+id/etNama"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nama Lengkap"
+        android:layout_marginTop="24dp" />
+
+    <EditText
+        android:id="@+id/etWa"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nomor WA - 0812xxxx"
+        android:inputType="phone"
+        android:layout_marginTop="12dp" />
+
+    <EditText
+        android:id="@+id/etDesa"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Desa - Nibungangus"
+        android:layout_marginTop="12dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bantu developer biar KebunKu tetap gratis. Tonton iklan 15 detik, akun langsung AKTIF + bonus 3x Posting Gratis!"
+        android:layout_marginTop="24dp" />
+
+    <Button
+        android:id="@+id/btnTontonIklan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="▶ TONTON IKLAN & AKTIFKAN AKUN"
+        android:backgroundTint="#2E7D32"
+        android:layout_marginTop="16dp" />
+
+    <Button
+        android:id="@+id/btnLewati"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Lewati Dulu"
+        android:backgroundTint="#E0E0E0"
+        android:textColor="#000000"
+        android:layout_marginTop="8dp" />
+
+</LinearLayout>
