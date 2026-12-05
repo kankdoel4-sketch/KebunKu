@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🌾 KebunKu"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:textColor="#2E7D32" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Dari Kebun Langsung ke Pembeli, Tanpa Tengkulak!"
+        android:gravity="center"
+        android:layout_marginTop="12dp" />
+
+    <Button
+        android:id="@+id/btnJadiPetani"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="JADI PETANI - DAFTAR GRATIS"
+        android:backgroundTint="#2E7D32"
+        android:layout_marginTop="32dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Lihat panen terbaru di sekitar Nibungangus"
+        android:layout_marginTop="16dp" />
+
+</LinearLayout>
